@@ -1,0 +1,74 @@
+#headerWrapper {
+  header {
+    padding: 2rem $gutter;
+    /* medium screens: slightly larger icon */
+    ion-icon {
+      font-size: 2.4rem;
+      color: rgb(255, 255, 255);
+      line-height: 1;
+      display: inline-block;
+    }
+  }
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Constrain header and nav to the same centered content width so left edges align */
+header {
+  max-width: 960px;
+  margin: 0 auto;
+  padding-left: $gutter;
+  padding-right: $gutter;
+  box-sizing: border-box;
+}
+
+#navWrapper nav ul {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 $gutter;
+  box-sizing: border-box;
+}
+
+#myButton {
+  display: none;
+}
+#theNav {
+  grid-template-rows: 1fr;
+}
+
+#theNav ul, #theNav ul.open {
+  display: flex;
+  justify-content: flex-start; /* left-justify on medium */
+  align-items: center;
+  gap: 1rem;
+}
+
+/* prevent items stretching so they sit left-aligned */
+#theNav ul li {
+  flex: 0 0 auto;
+}
+#theNav ul li a {
+  padding: .4rem .75rem;
+  border: none;
+}
+#navWrapper {
+  /* removed border-bottom so nav has no blue line */
+  border-bottom: none;
+}
+
+
+.allcards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $gutter;
+    section {
+        flex-basis: calc(50% - ($gutter / 2));
+    }
+}
+
+footer div {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+}

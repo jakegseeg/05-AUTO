@@ -1,0 +1,8 @@
+{
+  "quotes": [
+    { "name": "Taylor H.", "city": "Detroit, MI", "quote": "Retro Motors brought my '67 Mustang back to life — attention to detail was incredible.", "rating": 5 },
+    { "name": "Sam P.", "city": "Grand Rapids, MI", "quote": "Fast turnaround and honest pricing. These folks really know old cars.", "rating": 4 },
+    { "name": "Riley K.", "city": "Lansing, MI", "quote": "Best restoration shop I've used. The paint matched the original perfectly.", "rating": 5 },
+    { "name": "Jordan M.", "city": "Ann Arbor, MI", "quote": "Professional, friendly, and they explained every step of the repair. Highly recommended.", "rating": 5 }
+  ]
+}

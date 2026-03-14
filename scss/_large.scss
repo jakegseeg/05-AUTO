@@ -1,0 +1,72 @@
+header, main, footer {
+    max-width: 960px;
+    margin: auto;
+}
+
+/* large screens: bigger header icon and title */
+header {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    h1 {
+        font-size: 2.6rem;
+        margin: 0;
+    }
+    ion-icon {
+        font-size: 3rem;
+        color: rgb(255, 255, 255);
+        line-height: 1;
+        display: inline-block;
+    }
+}
+
+
+
+
+/*NAV cosas */
+#myButton {
+    display: none;
+}
+
+#theNav ul, #theNav ul.open {
+    display: flex;
+    justify-content: flex-start; /* left-justify on large */
+    align-items: center;
+    gap: 1.25rem;
+}
+
+/* prevent items stretching so they sit left-aligned */
+#theNav ul li {
+    flex: 0 0 auto;
+}
+#theNav ul li a { padding: .5rem .9rem; }
+
+/* Align header and nav inner container to the same content width */
+header {
+    max-width: 960px;
+    margin: 0 auto;
+    padding-left: $gutter;
+    padding-right: $gutter;
+    box-sizing: border-box;
+}
+
+#navWrapper nav ul {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 $gutter;
+    box-sizing: border-box;
+}
+
+
+/* end nav cosas */
+.allcards {
+
+    section {
+        flex-basis: calc(33.333% - ($gutter * 2 / 3));
+    }
+}
+
+footer div {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Auto Shop</title>
+    <meta name="description" content="A simple responsive starter template." />
+    <meta name="author" content="Jake Seegmiller" />
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;700&display=swap" rel="stylesheet" />
+    <link href="css/styles.min.css" rel="stylesheet" />
+
+    <!-- Fav icon info-->
+
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="manifest" href="site.webmanifest" />
+  </head>
+  <body>
+    <div id="headerWrapper">
+      <header>
+        <img src="images/pageLOGO.png" alt="logo" width="40" height="40" /> 
+        <h1>Retro Motors</h1>
+        <a class="header-phone" href="tel:6162160499">(616) 216-0499</a>
+      </header>
+    </div>
+
+    <div id="navWrapper">
+      <nav id="theNav">
+        <button id="myButton"></button>
+
+        <ul>
+          <li class="active"><a href="#">Home</a></li>
+          <li><a href="#">Vehicles</a></li>
+          <li><a href="#">Our Community</a></li>
+
+
+        </ul>
+      </nav>
+    </div>
+
+    <div id="mainWrapper">
+      <main>
+        <div class="carHero">
+          <img src="images/car.jpg" width="930" height="600" alt="car" />
+          <p>This is one selection of our Vintage Collection!</p>
+        </div>
+        <!-- Services: do not modify the hero above -->
+        <section class="services">
+          <h2>Our Vintage Services</h2>
+          <div class="services-grid">
+            <article class="service">
+              <img src="images/wrench-svgrepo-com.svg" alt="wrench icon" class="service__svg" />
+              <h3>Tune & Repair</h3>
+              <p>Complete mechanical repairs and tune-ups for classics and modern cars.</p>
+              <a class="btn" href="#">Learn more</a>
+            </article>
+
+            <article class="service">
+              <img src="images/free-tire-svgrepo-com.svg" alt="tire icon" class="service__svg" />
+              <h3>Tires & Alignment</h3>
+              <p>Wheel balancing, alignment and premium tire service.</p>
+              <a class="btn" href="#">Learn More</a>
+            </article>
+
+            <article class="service">
+              <img src="images/engine-motor-svgrepo-com.svg" alt="gasket icon" class="service__svg" />
+              <h3>Engine Care</h3>
+              <p>Diagnostics, gasket replacement and performance tuning.</p>
+              <a class="btn" href="#">Learn More</a>
+            </article>
+
+            <article class="service">
+              <img src="images/restore-history-svgrepo-com.svg" alt="engine icon" class="service__svg" />
+              <h3>Restoration</h3>
+              <p>Full restoration: body, paint and drivetrain for vintage vehicles.</p>
+              <a class="btn" href="#">Learn More</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="testimonials">
+          <h2>Customer Quotes</h2>
+          <div id="quotes" class="quotes"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="footerWrapper">
+      <footer>
+        <div>
+          <section class="contact">
+            <p>
+              <ion-icon name="person-circle-outline"></ion-icon>Jake Seegmiller
+            </p>
+            <p><ion-icon name="home-outline"></ion-icon>GOOD DESIGN CO</p>
+            <p>
+              <ion-icon name="mail-open-outline"></ion-icon
+              ><a href="mailto:jakegseeg@gmail.com">jakegseeg@gmail.com</a>
+            </p>
+            <p>
+              <ion-icon name="phone-portrait-outline"></ion-icon
+              ><a href="tel:6162160499">616 216 0499</a>
+            </p>
+            <p>
+              <ion-icon name="laptop-outline"></ion-icon>
+              <a href="http://tinyurl.com/JakeSeegmillerPortfolio"
+                >My Portfolio</a
+              >
+            </p>
+          </section>
+          <section class="social">
+            <h2>Follow Us</h2>
+            <ul>
+              <li>
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+              </li>
+              <li>
+                <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+              </li>
+              <li>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+              </li>
+            </ul>
+          </section>
+          <section class="location">
+            <address>
+              <p>123 Main Street</p>
+              <p>City, State ZIP</p>
+              <p>United States</p>
+            </address>
+          </section>
+        </div>
+        <p class="legal">
+          &copy; <span id="year">x</span> &bull; GOOD DESIGN INC
+          <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> |
+          <a href="#">Clients</a>
+        </p>
+      </footer>
+    </div>
+    <script src="js/scripts.js" type="module"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>

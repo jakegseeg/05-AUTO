@@ -1,0 +1,438 @@
+/* Prevent adjustments of font size after orientation changes.  */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  height: 100%;
+}
+
+/*---- apply a natural box layout model to all elements -------*/
+* {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box; /*---- padding is inside, margin is outside -------*/
+}
+
+body {
+  height: 100%;
+  font-family: $defaultFont;
+  font-weight: $normalWeight;
+  color: $fontColor;
+}
+
+#headerWrapper {
+  background-color: $primaryColor;
+  color: $secondaryColor;
+  padding: $gutter;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem $gutter;
+  gap: 8px;
+
+  /* small screens: compact icon + heading */
+  ion-icon {
+    font-size: 1.6rem;
+    color: rgb(255, 255, 255);
+    line-height: 1;
+    display: inline-block;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: $normalWeight;
+    color: rgb(255, 255, 255);
+  }
+  .header-phone {
+    margin-left: auto;
+    color: $secondaryColor;
+    text-decoration: none;
+    font-weight: $boldWeight;
+    font-size: 0.95rem;
+    align-self: center;
+  }
+}
+
+
+
+
+
+
+
+
+#navWrapper {
+  /* top matches header background; gradient flows top  */
+  nav {
+    background-color: rgb(0, 0, 0); /* fallback — matches #headerWrapper */
+    background-image: linear-gradient(
+      to bottom,
+      $primaryColor 0%,
+      $secondaryColor 100%
+    );
+    color: $secondaryColor;
+    padding: $gutter;
+  }
+}
+
+
+
+nav {
+  ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    li {
+      flex: 1;
+    }
+     // border-bottom: 1px solid #7562f2;
+      transition: background-color 0.18s ease, color 0.18s ease;
+      @media (hover: hover) and (pointer: fine) {
+        &:hover { background: rgba(255,255,255,0.06); color: $fontColor; }
+      }
+  }
+  a {
+    display: block;
+    padding: 0.75rem;
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    &:hover {
+      color: white;
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//button stuff
+#myButton::before {
+    content: "\2630";
+}
+
+//style button
+#myButton {
+    border: none;
+    background: none;
+    font-size: 2rem;
+    padding: 0;
+    width: 44px;
+    height: 44px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+}
+
+#theNav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  li a {
+    color: $secondaryColor;
+    display: block;
+    padding: .75rem $gutter;
+    text-decoration: none;
+  //  border-bottom: 1px solid #7562f2;
+    &:hover {
+      color: $fontColor;
+      }
+  }
+  li.active a {
+    color: $secondaryColor;
+
+    
+
+  }
+}
+
+
+
+#myButton.open::before {
+  content: "\2715";
+}
+
+#theNav {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s ease-out;
+  ul {
+    overflow: hidden;
+  }
+}
+
+#theNav.open {
+  grid-template-rows: 1fr;
+}
+
+
+
+.carHero {
+ // border: $primaryColor dashed 1px;
+  margin-top: $gutter;
+  position: relative;
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  p {
+    position: absolute;
+    margin: 0;
+    background: linear-gradient(90deg,rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, .9) 50%, rgba(255, 255, 255, 0) 100%);
+    padding: 1rem;
+    top: calc(50% - 35px);
+    width: 80%;
+    left: 10%;
+    text-align: center;
+    color: #600;
+    font-size: 2rem;
+  }
+}
+
+h1 {
+  margin: 0;
+}
+
+/* Simple services & quotes styling (minimal) */
+.services { 
+  padding: 1rem $gutter;
+ }
+.services-grid { 
+  display: grid; 
+  gap: 1rem; 
+  grid-template-columns: 1fr; 
+}
+.service {
+  text-align: center;
+  padding: .75rem;
+  border-radius: 6px;
+}
+.service__svg { 
+  width: 96px;
+  height: 96px;
+  display: block;
+  margin: 0 auto .5rem;
+  transition: transform .5s ease;
+}
+.service__svg:hover {animation: theBounce 1s 1;}
+  @keyframes theBounce {
+    0% { transform: translateY(0); }
+    30% { transform: translateY(-15px); }
+    50% { transform: translateY(0); }
+    70% { transform: translateY(-7px); }
+    100% { transform: translateY(0); }
+  }
+
+.btn { 
+  display: inline-block; 
+  margin-top: .5rem; 
+  padding: .4rem .8rem; 
+  background: $primaryColor; 
+  color: white; 
+  text-decoration: none; 
+  border-radius: 6px; 
+}
+.quotes { 
+  padding: 1rem $gutter; 
+  display: grid; gap: 1rem; 
+}
+.quote { 
+  padding:.75rem; 
+  background: rgba(0,0,0,0.03); 
+  border-radius:6px; 
+}
+
+.quote__rating { display:flex; gap:4px; margin-bottom: .5rem; }
+.quote__rating img { width:18px; height:18px; display:inline-block; }
+
+@media (min-width: 35rem) {
+  .services-grid { grid-template-columns: repeat(2,1fr); }
+  .quotes { grid-template-columns: repeat(2,1fr); }
+  .carHero { margin-top: ($gutter * 1.5); }
+}
+
+@media (min-width: 60rem) {
+  .services-grid { grid-template-columns: repeat(4,1fr); }
+}
+
+
+
+
+// .allcards {
+//   padding: 0 $gutter;
+//   section {
+//     border: 1px solid black;
+//     border-radius: 10px;
+//     overflow: hidden;
+//     margin: 1rem 0;
+//     h2,
+//     p,
+//
+
+
+
+
+
+
+//     img {
+//       margin: 0;
+//       padding: 1rem $gutter;
+//     }
+//     h2 {
+//       background-color: $secondaryColor;
+//       font-size: 1.5rem;
+
+//       text-align: center;
+//     }
+//     img {
+//       width: 100%;
+//       height: auto;
+//       display: block;
+//     }
+//     img.e2e {
+//       padding: 0;
+//     }
+//     p {
+//       font-style: italic;
+//     }
+
+//     a {
+//       display: block;
+//       background-color: $primaryColor;
+//       padding: 0.75rem;
+//       text-align: center;
+//       margin: 0 3rem 1rem 3rem;
+//       border-radius: 8px;
+//       color: white;
+//       text-decoration: none;
+//     }
+//   }
+// } // end allcards
+
+// begin footer
+
+#footerWrapper {
+  background-color: $primaryColor;
+}
+footer {
+  padding: 0.5rem $gutter;
+  /* layout the three footer columns: contact, social, location */
+  div {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  // optional section styles
+
+  section.contact {
+    p {
+      font-size: 1.2rem;
+      margin: 0.5rem 0;
+        color: $secondaryColor;
+    }
+    ion-icon {
+      color: $secondaryColor;
+      padding-right: 5px;
+    }
+    /* make contact links (email, phone, portfolio) match white color and remove underline */
+    a {
+      color: $secondaryColor;
+      text-decoration: none;
+    }
+  } // end contact
+
+  section.social {
+    /* stack heading over the icons; align to the right when laid out in the footer */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+
+    h2 {
+      margin: 0 0 0.5rem 0;
+      align-self: center;
+      text-align: center;
+      color: $secondaryColor;
+    }
+
+    /* remove default list styling and lay icons out horizontally */
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+      align-self: flex-end;
+    }
+
+    ul li {
+      margin: 0;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin: 0.25rem;
+      padding: 0.5rem;
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+      &:hover {
+        color: $fontColor;
+      }
+    }
+  } // end social
+
+  section.location {
+    font-size: 1rem;
+    color: $secondaryColor;
+  } // end location
+
+  p.legal {
+    margin: 0;
+    font-weight: $lightWeight;
+    text-align: center;
+    color: rgb(0, 0, 0);
+  }
+}
